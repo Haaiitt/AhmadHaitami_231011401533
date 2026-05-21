@@ -12,8 +12,8 @@
       <thead>
         <td>Nama</td>
         <td>Harga</td>
-        <td>Stock</td>
-        <td>Deskripsi</td>
+        <td>Stok</td>
+        <td>Kategori</td>
       </thead>
       <tbody>
         <template v-for="category in data" :key="category.id">
